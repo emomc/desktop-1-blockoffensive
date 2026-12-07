@@ -1,0 +1,1 @@
+com.ptcrys.fpsmatch.compat.kubejs.FPSMatchKubeJSPlugin fpsmatch

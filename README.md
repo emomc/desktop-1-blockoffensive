@@ -1,0 +1,5 @@
+# BlockOffensive
+
+来源为桌面目录 1 中以下项目路径。
+
+- 模组/战斗核心/BlockOffensive

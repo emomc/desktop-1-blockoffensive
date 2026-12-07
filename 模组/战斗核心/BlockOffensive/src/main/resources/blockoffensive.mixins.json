@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  },
+  "package": "net.ptcrys.blockoffensive.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "blockoffensive.refmap.json",
+  "plugin": "net.ptcrys.blockoffensive.BlockOffensiveMixinPlugin",
+  "mixins": [
+    "C4KitsItemEntityMixin",
+    "ItemEntityPickupAccessor",
+    "MatchDropPickupAccessor",
+    "StepSoundMixin"
+  ],
+  "client": [
+    "client.DeathWorldRenderMixin",
+    "client.PostChainAccessor",
+    "client.PostPassAccessor",
+    "client.PlayerRendererMixin",
+    "client.ShopPreviewPoseMixin",
+    "client.C4ItemOutlineMixin",
+    "client.SoundEngineChannelAccessor",
+    "client.SoundManagerAccessor",
+    "client.ClientPacketListenerAccessor",
+    "client.PlayerInfoInvoker",
+    "tacz.IntroTaczAnimationManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
